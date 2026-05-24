@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<?import java.net.URL?>
+<BorderPane fx:id="root"
+            xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="View.PropertiesWindowController"
+            styleClass="props-root">
+
+    <stylesheets>
+        <URL value="@../style.css"/>
+    </stylesheets>
+
+    <top>
+        <Label text="Application Properties"
+               styleClass="help-title"
+               BorderPane.alignment="CENTER"/>
+    </top>
+
+    <center>
+        <TableView fx:id="table"
+                   styleClass="props-table"
+                   BorderPane.alignment="CENTER">
+            <columns>
+                <TableColumn fx:id="keyCol"   text="Key"   prefWidth="180"/>
+                <TableColumn fx:id="valueCol" text="Value" prefWidth="220"/>
+            </columns>
+        </TableView>
+    </center>
+
+    <bottom>
+        <Button text="Close" onAction="#close"
+                styleClass="help-btn"
+                BorderPane.alignment="CENTER"
+                maxWidth="90"/>
+    </bottom>
+</BorderPane>

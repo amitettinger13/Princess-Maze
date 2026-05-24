@@ -1,0 +1,185 @@
+.main-background {
+    -fx-border-color: magenta;
+       -fx-border-width: 6;
+}
+/* menu button */
+.menu-btn {
+
+    -fx-background-color: #ffe6f5;
+    -fx-background-radius: 30em;
+    -fx-background-insets: 0;
+
+
+    -fx-border-color: #d7148f;
+    -fx-border-width: 2;
+    -fx-border-radius: 30em;
+
+
+    -fx-text-fill: #d7148f;
+    -fx-font-size: 22px;
+    -fx-font-family: "System Italic";
+    -fx-padding: 10 28;
+
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 4, 0, 0, 1);
+    -fx-pref-width: 180px;
+}
+
+.menu-btn:hover {
+    -fx-background-color: #ffd0f3;
+    -fx-translate-y: -1;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(255,0,128,0.35), 8, 0, 0, 0);
+
+}
+
+.game-btn {
+
+    -fx-background-color: #ffe6f5;
+    -fx-background-radius: 30em;
+    -fx-background-insets: 0;
+
+
+    -fx-border-color: #d7148f;
+    -fx-border-width: 2;
+    -fx-border-radius: 30em;
+
+
+    -fx-text-fill: #d7148f;
+    -fx-font-size: 15px;
+    -fx-font-family: "System Italic";
+    -fx-padding: 10 28;
+
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 4, 0, 0, 1);
+}
+
+.game-btn:hover {
+    -fx-background-color: #ffd0f3;
+    -fx-translate-y: -1;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(255,0,128,0.35), 8, 0, 0, 0);
+
+}
+
+.button {
+    -fx-background-color: transparent;
+    -fx-border-color: deeppink;
+    -fx-text-fill: hotpink;
+}
+.transparent {
+    -fx-background-color: transparent;
+}
+/* style.css */
+.title-label {
+    /
+    -fx-font-family: "Segoe Print", "Comic Sans MS", "System";
+    -fx-font-size: 54px;
+    -fx-font-weight: bold;
+    -fx-font-style: italic;
+
+
+    -fx-text-fill: linear-gradient(#ff6fa5 0%, #d70069 100%);
+
+
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 6, 0.2, 0, 4),
+                dropshadow(gaussian, rgba(255, 105, 180, 0.55), 12, 0.1, 0, 0);
+
+
+    -fx-padding: 40 0 20 0;
+}
+
+
+.help-bg {
+
+    -fx-background-color: linear-gradient(from 0% 0% to 0% 100%,
+                                          #fff5fd 0%, #ffeaf9 100%);
+    -fx-background-radius: 14;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 12, 0, 0, 4);
+}
+
+
+.help-title {
+    -fx-font-family: "Segoe Print","Comic Sans MS","System";
+    -fx-font-size: 28px;
+    -fx-text-fill: #d3166c;
+    -fx-padding: 18 0 6 0;
+    -fx-text-alignment: center;
+}
+
+
+.story-text {
+    -fx-font-size: 15px;
+    -fx-text-fill: #4e0045;
+    -fx-text-alignment: center;
+}
+
+
+.instruction-card {
+    -fx-background-color: rgba(255,255,255,0.85);
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-border-color: #d3166c;
+    -fx-alignment: center;
+}
+
+.card-title {
+    -fx-font-weight: bold;
+    -fx-text-fill: #d3166c;
+    -fx-underline: true;
+    -fx-padding: 0 0 4 0;
+    -fx-text-alignment: center;
+}
+
+
+.help-btn {
+    -fx-background-color: #ffb0d8;
+    -fx-background-radius: 20;
+
+
+    -fx-border-color: #d3166c;
+    -fx-border-width: 2;
+    -fx-border-radius: 20;
+    -fx-background-insets: 0;
+
+    -fx-text-fill: #820040;
+    -fx-font-weight: bold;
+    -fx-padding: 6 22;
+}
+.help-btn:hover {
+    -fx-background-color: #ffc8e7;
+}
+
+
+.help-scroll {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+
+.props-root {
+    -fx-background-color: linear-gradient(from 0% 0% to 0% 100%, #fff5fd 0%, #ffeaf9 100%);
+    -fx-background-radius: 12;
+    -fx-padding: 10;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.22), 10, 0, 0, 3);
+}
+
+
+.props-table .column-header {
+    -fx-background-color: #ffb0d8;
+    -fx-border-color: #d3166c;
+}
+.props-table .column-header .label {
+    -fx-text-fill: #820040;
+    -fx-font-weight: bold;
+    -fx-alignment: CENTER;
+}
+
+
+.props-table .table-row-cell:odd { -fx-background-color: #fff0fb; }
+.props-table .table-row-cell:even{ -fx-background-color: transparent; }
+
+
+
+.props-table .table-cell {
+    -fx-border-color: transparent #d3166c #d3166c transparent;
+    -fx-border-width: 0 0.5 0.5 0;
+}
+

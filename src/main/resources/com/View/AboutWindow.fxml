@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+<?import java.net.URL?>
+
+<BorderPane fx:id="root"
+            xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="View.AboutWindowController"
+            styleClass="help-bg"
+            prefWidth="520"
+            prefHeight="440">
+    <stylesheets>
+        <URL value="@../style.css"/>
+    </stylesheets>
+
+
+    <top>
+        <Label text="About - The Princess Maze"
+               styleClass="help-title"
+               BorderPane.alignment="CENTER"/>
+    </top>
+
+
+    <center>
+        <ScrollPane fitToWidth="true"
+                    styleClass="help-scroll"
+                    BorderPane.alignment="CENTER">
+            <content>
+                <VBox alignment="TOP_LEFT"
+                      spacing="18"
+                      BorderPane.alignment="CENTER">
+                    <padding>
+                        <Insets top="20" right="20" bottom="20" left="28"/>
+                    </padding>
+
+                    <Label wrapText="true"
+                           styleClass="story-text"
+                           text=
+
+"Hey there! We’re Maayan and Amit , and we built The Princess Maze in JavaFX using an MVVM structure.
+We generate mazes with our custom MyMazeGenerator, which uses a depth-first backtracking algorithm,
+and we solve them with the BestFirstSearch strategy. On the server side, everything runs through a thread pool of size 10
+to handle maze creation and solution requests in parallel. You can save and load mazes (with light compression), spin up a
+new game or connect as a client, and hit “Solve” to see the shortest path pop up on screen.
+Your mission? Guide the princess through those winding corridors, avoid dead-ends, and reunite her with her true
+love—the prince waiting at the heart of the maze!"
+/>
+
+                </VBox>
+            </content>
+        </ScrollPane>
+    </center>
+
+
+    <bottom>
+        <Button text="Close"
+                onAction="#close"
+                styleClass="help-btn"
+                maxWidth="90"
+                BorderPane.alignment="CENTER"/>
+    </bottom>
+</BorderPane>
+
